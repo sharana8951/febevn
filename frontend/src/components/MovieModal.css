@@ -1,0 +1,157 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.modal-content {
+  background-color: #1f1f1f;
+  border-radius: 8px;
+  max-width: 900px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.modal-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 28px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1001;
+  transition: background-color 0.3s;
+}
+
+.modal-close:hover {
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 40px;
+}
+
+.modal-poster {
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.modal-poster img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.no-poster-large {
+  width: 100%;
+  padding-top: 150%;
+  background-color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #737373;
+  font-size: 18px;
+}
+
+.modal-details {
+  color: #fff;
+}
+
+.modal-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #fff;
+}
+
+.modal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.meta-item {
+  color: #737373;
+  font-size: 14px;
+}
+
+.rating {
+  margin-bottom: 20px;
+}
+
+.rating-label {
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+.rating-value {
+  color: #e50914;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.genre,
+.director,
+.actors,
+.plot,
+.awards {
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.genre strong,
+.director strong,
+.actors strong,
+.plot strong,
+.awards strong {
+  color: #e50914;
+  margin-right: 8px;
+}
+
+.plot p {
+  margin-top: 8px;
+  color: #d0d0d0;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .modal-body {
+    padding: 20px;
+  }
+
+  .modal-title {
+    font-size: 24px;
+  }
+
+  .modal-poster {
+    max-width: 200px;
+  }
+}
